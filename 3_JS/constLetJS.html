@@ -1,0 +1,9 @@
+<button id="card-btn">Cart (0)</button>
+<script>
+const btn = document.getElementById("card-btn");
+let count = 0;
+btn.addEventListener('click',()=>{
+count++;
+btn.textContent = `Cart (${count})`;
+});
+</script>
